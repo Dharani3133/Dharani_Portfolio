@@ -41,6 +41,21 @@
             text-shadow: 0 0 8px #3d69bb;
         }
 
+        .download-nav-btn {
+            padding: 6px 12px;
+            background-color: #3d69bb;
+            border-radius: 6px;
+            font-weight: bold;
+            color: black !important;
+            box-shadow: 0 0 10px #3d69bb;
+        }
+
+        .download-nav-btn:hover {
+            background-color: white !important;
+            color: #3d69bb !important;
+            box-shadow: 0 0 20px #3d69bb;
+        }
+
         .container {
             width: 85%;
             max-width: 1100px;
@@ -48,7 +63,6 @@
             padding-top: 110px;
         }
 
-        /* HERO SECTION */
         .hero-section {
             text-align: center;
             padding: 80px 20px;
@@ -102,7 +116,6 @@
             transform: scale(1.07);
         }
 
-        /* ⭐ ANIMATED RESUME BUTTON */
         .animated-resume-btn {
             animation: pulseGlow 1.8s infinite;
         }
@@ -113,7 +126,6 @@
             100% { box-shadow: 0 0 8px #3d69bb; }
         }
 
-        /* ⭐ RESUME PREVIEW */
         .section-title {
             text-align: center;
             font-size: 28px;
@@ -127,7 +139,6 @@
             border-top: 2px solid #3d69bb;
         }
 
-        /* ⭐ FLOATING RESUME BUTTON */
         .floating-resume-btn {
             position: fixed;
             right: 25px;
@@ -160,7 +171,6 @@
         }
     </style>
 
-    <!-- ICONS -->
     <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 </head>
 
@@ -171,10 +181,11 @@
         <a href="#hero">Home</a>
         <a href="#resume">Resume</a>
         <a href="#contact">Contact</a>
+        <!-- ⭐ New Download Button in Navbar -->
+        <a href="resume.pdf" download class="download-nav-btn">Download PDF</a>
     </nav>
 </header>
 
-<!-- HERO SECTION (UPDATED) -->
 <section id="hero" class="hero-section">
     <div class="container">
         <img src="Pic.jpg" alt="Profile" class="profile-image">
@@ -186,16 +197,11 @@
             data interpretation, and front-end development.
         </p>
 
-        <!-- ⭐ Animated Resume Button -->
-        <a href="resume.pdf" download class="neon-button animated-resume-btn">
-            Download Resume
-        </a>
-
+        <a href="resume.pdf" download class="neon-button animated-resume-btn">Download Resume</a>
         <a href="#contact" class="neon-button">Let's Connect</a>
     </div>
 </section>
 
-<!-- ⭐ RESUME PREVIEW SECTION -->
 <section id="resume" class="dark-bg-alt">
     <div class="container">
         <h2 class="section-title">Resume Preview</h2>
@@ -210,12 +216,10 @@
     </div>
 </section>
 
-<!-- ⭐ FLOATING RESUME BUTTON -->
 <a href="resume.pdf" download class="floating-resume-btn">
     <i class="fas fa-file-download"></i>
 </a>
 
-<!-- CONTACT SECTION -->
 <section id="contact" class="hero-section">
     <div class="container">
         <h2 class="section-title">Contact Me</h2>
